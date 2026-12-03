@@ -145,6 +145,12 @@ input[type=search]{font:400 1rem/1.4 var(--sans);padding:.6rem .8rem;border:1px 
 .feat h2 a{color:var(--ink);text-decoration:none}.feat h2 a:hover{text-decoration:underline}
 .feat p{margin:.75rem 0 0}
 .feat .more{font:500 .95rem/1.4 var(--sans)}
+.feat-side{list-style:none;margin:1.5rem 0 0;padding:1.1rem 0 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 2rem}
+.feat-side li{margin:0}
+.feat-side .kick{font-size:.72rem;margin:0 0 .35rem}
+.feat-side a{font:600 1.05rem/1.3 var(--serif);color:var(--ink);text-decoration:none}.feat-side a:hover{text-decoration:underline}
+.feat-side li>p:last-child{font-size:.92rem;color:var(--muted);margin:.35rem 0 0}
+@media (max-width:560px){.feat-side{grid-template-columns:1fr}}
 
 /* portrait */
 .portrait{margin:0}
