@@ -6,7 +6,14 @@
 <description>Razgovori o demokraciji, Matjaž Gruden.</description>
 <language>sl</language>
 <atom:link href="https://matjazgruden.eu/sl/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 23 Nov 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>Zakaj sem zoper zdravo pamet</title>
+<link>https://matjazgruden.eu/sl/clanki/novejse/zakaj-sem-zoper-zdravo-pamet.html</link>
+<guid isPermaLink="true">https://matjazgruden.eu/sl/clanki/novejse/zakaj-sem-zoper-zdravo-pamet.html</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>Predsednik vlade je nekaj dni pred nedeljskim referendumom o interventnem zakonu na družbenih omrežjih objavil posnetek, v katerem je…</description>
+</item>
 <item>
 <title>Dragi gospodarstveniki, razmislite še enkrat</title>
 <link>https://matjazgruden.eu/sl/clanki/novejse/dragi-gospodarstveniki-razmislite-se-enkrat.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://matjazgruden.eu/sl/clanki/2025/slovenija-proti-genocidu.html</guid>
 <pubDate>Mon, 11 Aug 2025 08:00:00 +0000</pubDate>
 <description>Svojo profesionalno kariero sem začel pred več kot tridesetimi leti v tedaj komaj vzpostavljeni slovenski diplomaciji. Kmalu sem odšel na delo v mednarodno…</description>
-</item>
-<item>
-<title>Lov na cigane</title>
-<link>https://matjazgruden.eu/sl/clanki/2025/lov-na-cigane.html</link>
-<guid isPermaLink="true">https://matjazgruden.eu/sl/clanki/2025/lov-na-cigane.html</guid>
-<pubDate>Mon, 28 Jul 2025 08:00:00 +0000</pubDate>
-<description>Naslov je namenoma provokativen. Izraz cigan je žaljivka, ki jo mnogi še vedno uporabljajo za pripadnike romske skupnosti. Ljudje, ki soljudi ne zmerjajo z…</description>
 </item>
 </channel>
 </rss>
