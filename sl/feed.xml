@@ -6,7 +6,14 @@
 <description>Razgovori o demokraciji, Matjaž Gruden.</description>
 <language>sl</language>
 <atom:link href="https://matjazgruden.eu/sl/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>Brez civilne družbe ni demokracije</title>
+<link>https://matjazgruden.eu/sl/clanki/novejse/brez-civilne-druzbe-ni-demokracije.html</link>
+<guid isPermaLink="true">https://matjazgruden.eu/sl/clanki/novejse/brez-civilne-druzbe-ni-demokracije.html</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>Leta 1992 sta umetnostna zgodovinarka Lena Nemirovska in njen mož, filozof Jurij Senokosov, s podporo Sveta Evrope v svoji moskovski…</description>
+</item>
 <item>
 <title>Zakaj sem zoper zdravo pamet</title>
 <link>https://matjazgruden.eu/sl/clanki/novejse/zakaj-sem-zoper-zdravo-pamet.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://matjazgruden.eu/sl/clanki/2025/spomini-na-demokracijo.html</guid>
 <pubDate>Mon, 25 Aug 2025 08:00:00 +0000</pubDate>
 <description>Proti koncu šolskega leta sem bil povabljen v Evropsko šolo v Strasbourgu na razgovor na temo »Prehodi v demokracijo«, ki so ga za učence zadnjega letnika…</description>
-</item>
-<item>
-<title>Slovenija proti genocidu</title>
-<link>https://matjazgruden.eu/sl/clanki/2025/slovenija-proti-genocidu.html</link>
-<guid isPermaLink="true">https://matjazgruden.eu/sl/clanki/2025/slovenija-proti-genocidu.html</guid>
-<pubDate>Mon, 11 Aug 2025 08:00:00 +0000</pubDate>
-<description>Svojo profesionalno kariero sem začel pred več kot tridesetimi leti v tedaj komaj vzpostavljeni slovenski diplomaciji. Kmalu sem odšel na delo v mednarodno…</description>
 </item>
 </channel>
 </rss>

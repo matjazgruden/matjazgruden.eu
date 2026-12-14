@@ -6,7 +6,14 @@
 <description>Conversations on democracy by Matjaž Gruden.</description>
 <language>en</language>
 <atom:link href="https://matjazgruden.eu/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0000</lastBuildDate>
+<item>
+<title>No Democracy Without Civil Society</title>
+<link>https://matjazgruden.eu/columns/recent/no-democracy-without-civil-society.html</link>
+<guid isPermaLink="true">https://matjazgruden.eu/columns/recent/no-democracy-without-civil-society.html</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>In 1992 the art historian Lena Nemirovskaya and her husband, the philosopher Yuri Senokosov, founded the Moscow School of Political…</description>
+</item>
 <item>
 <title>Why I Am Against Common Sense</title>
 <link>https://matjazgruden.eu/columns/recent/why-i-am-against-common-sense.html</link>
@@ -209,13 +216,6 @@
 <guid isPermaLink="true">https://matjazgruden.eu/columns/2025/memories-of-democracy.html</guid>
 <pubDate>Mon, 25 Aug 2025 08:00:00 +0000</pubDate>
 <description>Toward the end of the school year, I was invited to the European School in Strasbourg for a discussion on “Transitions to Democracy,” organized by history…</description>
-</item>
-<item>
-<title>Slovenia Against Genocide</title>
-<link>https://matjazgruden.eu/columns/2025/slovenia-against-genocide.html</link>
-<guid isPermaLink="true">https://matjazgruden.eu/columns/2025/slovenia-against-genocide.html</guid>
-<pubDate>Mon, 11 Aug 2025 08:00:00 +0000</pubDate>
-<description>I began my professional career more than thirty years ago in the then barely established Slovenian diplomatic service. I soon went to work for an international…</description>
 </item>
 </channel>
 </rss>
